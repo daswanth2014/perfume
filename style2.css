@@ -1,0 +1,142 @@
+.body {
+  background-color: #f3d6ca;
+}
+
+.navbar-brand {
+  font-family: CINZEL DECORATIVE;
+}
+
+.art {
+  color: #eebda8;
+}
+
+.ribbon {
+  padding: 15px 40px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+  clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%);
+}
+
+.gray {
+  background: #a7a8a9;
+}
+
+.pink {
+  background: #eebda8;
+}
+
+.discount {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #000;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.heart {
+  color: red;
+  
+}
+
+.product-card {
+  background:#eebda8 ;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-img {
+  border-radius: 15px;
+  margin: 15px;
+  
+
+}
+.container1{
+
+  background: white;
+}
+.card-text{
+  font-family: Montserrat;
+}
+.card-title{
+  font-family:CINZEL DECORATIVE ;
+}
+.lead{
+  color: #f1ae91;
+}
+ 
+
+    
+    .vertical-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      color: #b57a4a;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    
+    .feature-number {
+      background: #eaeaea;
+      padding: 8px 14px;
+      font-weight: 600;
+      border-radius: 6px;
+      
+      
+    }
+
+    .feature-title {
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .feature-text {
+      font-size: 14px;
+      color: #666;
+    }
+    .small{
+      background-color:#B9A792;
+    }
+    .banner {
+      background-color:#eaeaea;        
+      padding: 50px 20px;
+      text-align: center;
+    font-family:Montserra ;}
+      .stars {
+            color: #ffc107; /* Bootstrap yellow color for stars */
+            font-size: 1.5rem;
+        }
+         .btn {
+            background-color: #f6c2ac;
+             padding: 15px 40px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+  
+}
+.btn1{
+      padding: 15px 40px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+  clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%);
+
+}
+ .text{
+            color: rgb(246, 203, 150);
+        }
+       .review-card{
+        background-color: #d6ccc7;
+       }
+       .back{
+        background-color: #fbe7de;
+       }
+       .red{
+        background-color: red;
+        font-size: 14px;
+        padding: 3px;
+       }

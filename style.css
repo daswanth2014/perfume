@@ -1,0 +1,18 @@
+ .btn-custom {
+            background-color: #edaa67; 
+            border-color: #f5a350;
+            color: #495057;
+        }
+        .btn-custom:hover {
+            background-color: #f3b47d;
+            border-color: #d4c5b8;
+        }
+        .form-container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+       
